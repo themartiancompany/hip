@@ -49,7 +49,7 @@ sold by The Martian Company for the HIP.
 
 [Buy one](
   https://www.paypal.com/ncp/payment/49L4HCVHW26V2)
-
+(not available at this time)
 
 ## Software
 
@@ -63,20 +63,20 @@ Some define it an app layer.
 Runs on mobile devices, on desktop and portable computers.
 
 
-### [DogeOS](https://github.com/themartiancompany/DogeOS)
+### [DogeOS](https://dogeos.humaninstrumentalityproject.org)
 
 Extension (so actually a subset) of Life with a specific focus
 on attempting to tackle certain concrete real world plaguing issues.
 
 
-### [Ur](https://github.com/themartiancompany/ur)
+### [Ur](https://ur.humaninstrumentalityproject.org)
 
 Uncensorable, undeletable, decentralized, distributed,
 unstoppable user repository and application store software
 running on blockchain networks, integral part of Life and DogeOS.
 
 
-### [Ethereum Virtual Machine File System](https://github.com/themartiancompany/evmfs)
+### [Ethereum Virtual Machine File System](https://evmfs.humaninstrumentalityproject.org)
 
 Distributed uncensorable file system used by the Ur running on
 Ethereum Virtual Machine-compatible blockchain networks.
@@ -86,7 +86,25 @@ Ethereum Virtual Machine-compatible blockchain networks.
 
 Uncensorable, undeletable, unstoppable, distributed,
 publishing platform pre-installed on DogeOS and
+distributed through the Ur.
 
+Yes we know this may be weird to read but what do you want to do about it?
+
+If you have doubts install the application with
+
+```bash
+ur \
+  twitter
+```
+
+or go ask Elon Musk,
+but it's not he will tell you all the truth anyway.
+
+And by the way he can always lie, he's an human after all and
+he has no obligations to tell the truth to anybody.
+
+Also eventually it's not like he can do anything about it except
+bringing down this HTTPS page (but not the EVMFS one) or kill us.
 
 ## Authors
 
@@ -107,8 +125,8 @@ namespace.
 
 An HTTP mirror of this website source code git repository
 is available on Github on
-[`themartiancompany/hip-website`](
-  https://github.com/themartiancompany/hip-website).
+[`themartiancompany/hip`](
+  https://github.com/themartiancompany/hip).
 
 An HTTP mirror of this website is available on the aforementioned
 repository's

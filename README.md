@@ -27,10 +27,20 @@
 
 # The Human Instrumentality Project (`hip`)
 
-<img
-   src="https://raw.githubusercontent.com/themartiancompany/.github/28cafd1165117814b8f28e33be634399e3d3d983/profile/data/hipps.svg"
-   width="500"
+<div
+  align="center"
+>
+<object
+   class="picture"
+   type="image/svg+xml"
+   data="https://hip.data.humaninstrumentalityproject.org/hipps.svg"
 />
+  <img
+    src="https://hip.data.humaninstrumentalityproject.org/hipps.jpg"
+    width="500"
+  />
+</object>
+</div>
 
 The Human Instrumentality Project provides
 hardware and software for the betterment of

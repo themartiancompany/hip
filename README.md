@@ -123,6 +123,10 @@ Github on
   https://github.com/themartiancompany)
 namespace.
 
+Static resources for this website are located on
+[`hip.data.humaninstrumentalityproject.org`](
+  https://hip.data.humaninstrumentalityproject.org).
+
 An HTTP mirror of this website source code git repository
 is available on Github on
 [`themartiancompany/hip`](
@@ -131,7 +135,13 @@ is available on Github on
 An HTTP mirror of this website is available on the aforementioned
 repository's
 [Github pages](
-  https://themartiancompany.github.io/hip).
+  https://themartiancompany.github.io/hip);
+static resources are mirrored on the
+[Github pages](
+  https://themartiancompany.github.io/hip-data)
+of
+[`themartiancompany/hip-data`](
+  https://github.com/themartiancompany/hip-data)
 
 
 ## License

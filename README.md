@@ -131,7 +131,7 @@ is available on Github on
 An HTTP mirror of this website is available on the aforementioned
 repository's
 [Github pages](
-  https://themartiancompany.github.io/human-instrumentality-project).
+  https://themartiancompany.github.io/hip).
 
 
 ## License
